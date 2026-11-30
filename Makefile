@@ -1,6 +1,6 @@
 CC=gcc
-CFLAGS=-c -Wall -g
-LDFLAGS=-ljpeg
+CFLAGS=-c -Wall -g -pthread
+LDFLAGS=-pthread -ljpeg
 SOURCES= mandel.c jpegrw.c 
 OBJECTS=$(SOURCES:.c=.o)
 EXECUTABLE=mandel
